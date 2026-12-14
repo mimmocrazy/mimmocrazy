@@ -12,9 +12,7 @@
 
 ### About
 
-I work on network security, Attack/Defense CTF infrastructure and Linux tooling.
-
-National finalist at **CyberChallenge.IT 2026**: I ran the team's A/D network infrastructure, built the traffic analysis and defense toolchain, and patched live services during the game.
+I'm interested in network security and infrastructure: how services are exposed, monitored and defended. Most of it comes from Attack/Defense CTFs such as CyberChallenge.IT. I also write small Linux tools for my own workflow.
 
 ---
 
