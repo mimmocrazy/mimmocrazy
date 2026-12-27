@@ -27,6 +27,7 @@ I'm interested in network security and infrastructure: how services are exposed,
 
 **Linux tools**
 
+- **[CLeanux](https://github.com/mimmocrazy/CLeanux)**: shows what fills a Linux disk and removes only what you choose. *Rust, Tauri, Svelte*
 - **[Ginseng](https://github.com/mimmocrazy/Ginseng)**: keeps a laptop awake with the lid closed, with a dashboard and a Telegram bot. *Python*
 - **[command-got-found](https://github.com/mimmocrazy/command-got-found)**: suggests the install command when a tool is missing. *Python*
 - **[xcol](https://github.com/mimmocrazy/xcol)**: pick columns from command output and act on them. *Bash*
